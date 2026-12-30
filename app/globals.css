@@ -890,3 +890,29 @@ button, input, textarea, select {
     padding: 4.5rem 1rem 3rem;
   }
 }
+
+
+/* Login page responsive layout */
+.login-page {
+  margin-left: -272px;
+  width: calc(100% + 272px);
+  max-width: none;
+  box-sizing: border-box;
+  overflow-x: hidden;
+}
+.login-card {
+  width: 100%;
+  max-width: min(440px, 100%);
+  box-sizing: border-box;
+}
+@media (max-width: 900px) {
+  .login-page {
+    margin-left: 0;
+    width: 100%;
+    max-width: 100%;
+    padding: 1rem;
+  }
+  .login-card {
+    max-width: 100%;
+  }
+}
