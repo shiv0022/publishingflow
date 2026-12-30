@@ -114,7 +114,7 @@ export default function LoginPage() {
 
   if (!isLoaded || user.loggedIn) {
     return (
-      <div style={{ minHeight: '100vh', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
+      <div className="login-page" style={{ minHeight: '100vh', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
         <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', color: 'var(--text-muted)' }}>
           <div className="spinner" /> Loading...
         </div>
@@ -123,19 +123,16 @@ export default function LoginPage() {
   }
 
   return (
-    <div style={{
-      minHeight: '100vh',
+    <div className="login-page" style={{ minHeight: '100vh',
       display: 'flex',
       alignItems: 'center',
       justifyContent: 'center',
       padding: '1.5rem',
       background: 'linear-gradient(135deg, #f8fafc 0%, #edf2f7 100%)',
-      marginLeft: '-272px',
-      width: 'calc(100% + 272px)',
+      boxSizing: 'border-box',
+      overflowX: 'hidden',
     }}>
-      <div style={{
-        width: '100%',
-        maxWidth: '440px',
+      <div className="login-card" style={{ width: '100%', maxWidth: 'min(440px, 100%)', boxSizing: 'border-box',
         background: '#ffffff',
         borderRadius: '20px',
         padding: '2.5rem 2rem',
