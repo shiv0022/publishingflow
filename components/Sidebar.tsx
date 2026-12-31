@@ -187,6 +187,30 @@ export function Sidebar() {
           </div>
         </div>
       </aside>
+      {/* Mobile bottom navigation (visible <=640px via globals.css) */}
+      <nav className="pf-bottom-nav" aria-label="Primary">
+        {[
+          { href: '/dashboard', label: 'Home', icon: LayoutDashboard },
+          { href: '/upload', label: 'Upload', icon: Upload },
+          { href: '/content', label: 'Content', icon: FileText },
+          { href: '/instagram', label: 'Instagram', icon: InstagramIcon },
+          { href: '/facebook', label: 'Facebook', icon: FacebookIcon },
+        ].map((item) => {
+          const Icon = item.icon;
+          return (
+            <Link
+              key={item.href}
+              href={item.href}
+              className={isActive(item.href) ? 'active' : ''}
+              aria-current={isActive(item.href) ? 'page' : undefined}
+              onClick={() => setMobileOpen(false)}
+            >
+              <Icon size={21} />
+              <span>{item.label}</span>
+            </Link>
+          );
+        })}
+      </nav>
     </>
   );
 }
