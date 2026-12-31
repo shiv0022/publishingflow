@@ -1037,3 +1037,10 @@ pre{white-space:pre-wrap;word-break:break-word;max-width:100%;}
 @media (prefers-reduced-motion:reduce){
   *,*::before,*::after{animation-duration:.01ms !important;transition-duration:.01ms !important;}
 }
+
+/* Mobile drawer above overlay; hamburger above both */
+@media (max-width:640px){
+  .sidebar{z-index:220;}
+  .sidebar-mobile-toggle{z-index:300;}
+  .sidebar-overlay{z-index:210;}
+}
