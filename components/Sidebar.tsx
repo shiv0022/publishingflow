@@ -191,8 +191,8 @@ export function Sidebar() {
       <nav className="pf-bottom-nav" aria-label="Primary">
         {[
           { href: '/dashboard', label: 'Home', icon: LayoutDashboard },
-          { href: '/upload', label: 'Upload', icon: Upload },
-          { href: '/content', label: 'Content', icon: FileText },
+          { href: '/upload', label: 'Upload', icon: UploadCloud },
+          { href: '/content', label: 'Content', icon: Calendar },
           { href: '/instagram', label: 'Instagram', icon: InstagramIcon },
           { href: '/facebook', label: 'Facebook', icon: FacebookIcon },
         ].map((item) => {
